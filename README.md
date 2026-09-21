@@ -22,7 +22,7 @@ sudo usermod -aG docker $USER
 newgrp docker
 ```
 
-## 🔧 Docker Setup
+## Docker Setup
 Clone this repo
 ```sh
 $ git clone https://github.com/RoboticsLab2026/ros2_docker_scripts.git
