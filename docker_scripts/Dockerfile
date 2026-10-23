@@ -65,7 +65,8 @@ RUN apt-get install -y ros-humble-xacro \
     ros-humble-ros2-control \
     ros-humble-ros2-controllers \
     ros-humble-ign-ros2-control \
-    ros-humble-joint-state-publisher
+    ros-humble-joint-state-publisher \
+    ros-humble-aruco-ros
 USER user
 
 #Clean image
