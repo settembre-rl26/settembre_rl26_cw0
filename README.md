@@ -41,6 +41,10 @@ To start the container
 ```sh
 $ ./docker_scripts/docker_run_container.sh
 ```
+# Please Note
+Due to issues I encountered with the graphics card and display permissions on my setup, the docker_run_container.sh script has been modified to automatically pass host GPU hardware permissions (/dev/dri) and configure X11/Wayland display forwarding. This provides 3D hardware acceleration and prevents GUI rendering crashes in simulation environments like Gazebo and Ignition Gazebo.
+
+
 Once the container is running, open another terminal and attach an additional terminal to the running container using:
 ```sh
 $ ./docker_scripts/docker_connect.sh.

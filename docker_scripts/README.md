@@ -36,7 +36,7 @@ Then log out and log in.
 
 Clone this repo 
 ```sh
-$ git clone https://github.com/RoboticsLab2025/ros2_docker_scripts.git
+$ git clone https://github.com/RoboticsLab2026/ros2_docker_scripts.git
 ```
 Open a terminal inside the cloned repo and make all the bash files executable
 ```sh
