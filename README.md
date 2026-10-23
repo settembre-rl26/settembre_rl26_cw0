@@ -41,7 +41,7 @@ To start the container
 ```sh
 $ ./docker_scripts/docker_run_container.sh
 ```
-# Please Note
+### Please Note
 Due to issues I encountered with the graphics card and display permissions on my setup, the docker_run_container.sh script has been modified to automatically pass host GPU hardware permissions (/dev/dri) and configure X11/Wayland display forwarding. This provides 3D hardware acceleration and prevents GUI rendering crashes in simulation environments like Gazebo and Ignition Gazebo.
 
 
